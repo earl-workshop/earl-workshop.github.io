@@ -4,14 +4,19 @@
 
 {% block content %}
   <div class="home-intro">
-    <p class="eyebrow">WWW 2027 · DUBLIN, IRELAND</p>
-    <div class="hero-title-row">
-      <h1>{{ config.title }}</h1>
-      <a class="hero-signpost" href="https://www2027.thewebconf.org/" target="_blank" rel="noopener noreferrer">
-        <span>CO-LOCATED WITH</span>
-        <img src="{{ get_url(path="img/www2027_logo.png") }}" alt="The ACM Web Conference 2027 (WWW 2027) official logo">
-        <small>WWW 2027 · Dublin, Ireland</small>
-      </a>
+    {% set earl_hero = resize_image(path="logos/EARL_logo_green.png", width=400, op="fit_width") %}
+    <div class="hero-banner">
+      <div class="hero-banner-logos">
+        <img class="hero-banner-earl" src="{{ earl_hero.url }}" alt="EARL Workshop logo">
+        <span class="hero-banner-divider" aria-hidden="true"></span>
+        <a class="hero-banner-www" href="https://www2027.thewebconf.org/" target="_blank" rel="noopener noreferrer">
+          <img src="{{ get_url(path="img/www2027_logo.png") }}" alt="The ACM Web Conference 2027 (WWW 2027) official logo">
+        </a>
+      </div>
+      <div class="hero-banner-text">
+        <h1>{{ config.title }}</h1>
+        <p>Co-located with <a href="https://www2027.thewebconf.org/" target="_blank" rel="noopener noreferrer">WWW 2027</a> · Dublin, Ireland</p>
+      </div>
     </div>
     {% include "intro.html" %}
   </div>

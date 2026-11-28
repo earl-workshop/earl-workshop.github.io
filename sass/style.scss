@@ -207,7 +207,9 @@ body {
 }
 
 .intro-lede {
-    max-width: 780px;
+    max-width: 860px;
+    margin-left: auto;
+    margin-right: auto;
     color: #3d4b57;
     font-size: 1.16rem;
     line-height: 1.7;
@@ -601,4 +603,46 @@ hr.shamrock-divider {
 .markdown .home-dates ul > li::before {
     background-image: $shamrock-white;
     opacity: 0.85;
+}
+
+// Hero banner: logos on top, title below
+.hero-banner {
+    margin-bottom: 1.6rem;
+    text-align: center;
+}
+
+.hero-banner-logos {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: clamp(1.2rem, 3vw, 2.4rem);
+    margin-bottom: 1.4rem;
+}
+
+.hero-banner-earl,
+.hero-banner-www img {
+    display: block;
+    height: clamp(52px, 7vw, 92px);
+    width: auto;
+}
+
+.hero-banner-www {
+    display: block;
+}
+
+.hero-banner-divider {
+    width: 1px;
+    height: clamp(40px, 5.5vw, 72px);
+    background: rgba(14, 122, 76, 0.3);
+}
+
+.hero-banner-text p {
+    margin: 0.6rem 0 0;
+    color: $earl-muted;
+    font-size: 0.95rem;
+    letter-spacing: 0.02em;
+}
+
+.home-intro .hero-banner-text h1 {
+    max-width: none;
 }
