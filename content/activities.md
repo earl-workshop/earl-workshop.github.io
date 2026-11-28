@@ -4,14 +4,12 @@ title = "Workshop Activities"
 
 ## Workshop format
 
-EARL 2027 will be held at The ACM Web Conference 2027 in Dublin, Ireland, on 11 May 2027.
+EARL 2027 will be a half-day workshop held in person at The ACM Web Conference 2027 in Dublin, Ireland, on 11 May 2027. Subject to approval by the WWW 2027 Workshop Chairs, remote presentation may be accommodated for invited speakers or oral presenters unable to attend in person. The poster session will be held in person.
 
 ## Programme highlights
 
-- **Invited talks:** Invited speakers will be announced after paper acceptance.
-- **Paper presentations:** Accepted papers will be presented at the workshop.
-- **Best Paper Award:** We plan to continue the award introduced in 2025 to recognize originality, technical excellence, and impact.
-
-## Programme
-
-The detailed programme will be announced after the review process. Information about previous editions is available in the [EARL 2026](https://earl-workshop.github.io/earl2026/), [EARL 2025](https://earl-workshop.github.io/earl2025/), and [EARL 2024](https://earl-workshop.github.io/earl2024/) archives.
+- **Invited talk:** At least one invited talk by a leading expert, followed by dedicated time for questions and discussion.
+- **Highlight oral presentations:** A selection of accepted papers will be presented orally, based on reviews and organizer deliberation.
+- **Interactive poster session:** The remaining accepted papers will be presented during an extended poster session designed to encourage direct discussion between authors and attendees.
+- **Community discussion:** A structured session, moderated by the organizers, on emerging challenges and open questions in LLM-enhanced recommender systems.
+- **Best Paper Award:** We will continue the Best Paper Award introduced in 2025, along with two Best Paper Runner-Up recognitions, to recognize originality, technical excellence, and impact.

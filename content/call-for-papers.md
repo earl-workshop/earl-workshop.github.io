@@ -4,9 +4,9 @@ title = "Call for Papers"
 
 ## Workshop scope
 
-EARL 2027 welcomes research on the evaluation and application of large language models within recommender systems. As a workshop of The ACM Web Conference 2027 (WWW 2027), we particularly encourage work connecting recommendation with core WWW 2027 themes, such as web search and information retrieval, web mining and content analysis, user modeling and personalization, social and conversational web platforms, and responsible web-scale AI systems.
+EARL 2027 welcomes research on the evaluation and application of large language models within recommender systems. We particularly encourage work that connects recommendation with core WWW themes such as search and recommendation, user modeling, personalization, Web platforms, responsible Web technologies, and Web mining.
 
-We welcome submissions from academia and industry, including exploratory work that raises important questions about the future of LLM-enhanced recommender systems.
+Recommender systems are a central component of many Web platforms, shaping how users access, discover, and interact with online content. Beyond novel methods and systems, EARL provides a dedicated space for critical reflection, evaluation methodology, deployment considerations, and debates on the responsible integration of LLMs into recommender systems. We welcome submissions from academia and industry, including exploratory work that raises important questions about emerging LLM-driven applications and their impact on users and online platforms.
 
 ## Topics of interest
 
@@ -21,13 +21,20 @@ Topics include, but are not limited to:
 - Personalization, user modeling, and recommendation across domains.
 - Fairness, safety, privacy, transparency, explainability, and responsible AI.
 
-## Submission
+## Submission formats
 
-Submissions are handled through [OpenReview](https://openreview.net/group?id=ACM.org/TheWebConf/2027/Workshop/EARL). Detailed submission formats and page limits will be announced soon.
+We invite submissions in two formats:
+
+- **Long papers:** up to 8 pages, plus additional pages for references. Intended for significant and enduring contributions.
+- **Short papers:** up to 4 pages, plus references. Suitable for promising work not yet mature enough for a long paper.
+
+Submissions should use the ACM Proceedings template in double-column format. All accepted papers will be non-archival and will be made publicly available on the workshop website. We particularly welcome contributions from early-career researchers and students.
+
+Submissions are handled through [OpenReview](https://openreview.net/group?id=ACM.org/TheWebConf/2027/Workshop/EARL).
 
 ## Review process
 
-Submissions will undergo double-blind peer review and will be evaluated based on academic soundness, relevance to the workshop themes, and interest to the WWW 2027 community.
+Submissions will undergo double-blind peer review and will be evaluated by at least three reviewers based on academic soundness, relevance to the workshop themes, and interest to the WWW 2027 community.
 
 ## Important dates
 

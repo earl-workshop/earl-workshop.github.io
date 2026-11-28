@@ -118,15 +118,15 @@ body {
 
 .hero-title-row {
     display: flex;
-    align-items: flex-end;
+    align-items: center;
     justify-content: flex-start;
-    gap: 2rem;
-    max-width: 1110px;
+    flex-wrap: wrap;
+    gap: 1rem 2rem;
 }
 
 .hero-signpost {
     display: flex;
-    flex: 0 0 180px;
+    flex: 0 0 auto;
     flex-direction: column;
     gap: 0.1rem;
     margin-left: 0.25rem;
@@ -154,15 +154,21 @@ body {
     letter-spacing: -0.02em;
 }
 
+.hero-signpost img {
+    display: block;
+    width: 190px;
+    height: auto;
+    margin: 0.35rem 0 0.2rem;
+}
+
 .hero-signpost small {
     color: $earl-muted;
     font-size: 0.78rem;
 }
 
 .hero-visual {
-    position: absolute;
-    top: 8.1rem;
-    right: 0;
+    flex: 0 0 238px;
+    margin-left: auto;
     width: 238px;
     padding: 0.9rem 1rem 0.8rem;
     border-top: 2px solid $earl-blue;
@@ -558,5 +564,26 @@ hr.shamrock-divider {
     margin-right: 0.45rem;
     vertical-align: -1px;
     background: $shamrock-white center / contain no-repeat;
+    opacity: 0.85;
+}
+
+.home-dates {
+    margin-bottom: 1.5rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.18);
+    color: #eaf4f8;
+}
+
+.home-dates h3 {
+    margin: 0 0 0.6rem;
+    font-size: 1.1rem;
+}
+
+.home-dates strong {
+    color: white;
+}
+
+.markdown .home-dates ul > li::before {
+    background-image: $shamrock-white;
     opacity: 0.85;
 }

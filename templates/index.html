@@ -9,23 +9,22 @@
       <h1>{{ config.title }}</h1>
       <a class="hero-signpost" href="https://www2027.thewebconf.org/" target="_blank" rel="noopener noreferrer">
         <span>CO-LOCATED WITH</span>
-        <strong>WWW 2027</strong>
-        <small>Dublin, Ireland</small>
+        <img src="{{ get_url(path="img/www2027_logo.png") }}" alt="The ACM Web Conference 2027 (WWW 2027) official logo">
+        <small>WWW 2027 · Dublin, Ireland</small>
       </a>
     </div>
     {% include "intro.html" %}
-    <div class="hero-visual">
-      <a href="https://www2027.thewebconf.org/" target="_blank" rel="noopener noreferrer">
-        <img src="{{ get_url(path="img/www2027_logo.png") }}" alt="The ACM Web Conference 2027 official logo">
-      </a>
-      <p>The ACM Web Conference 2027 · Dublin, Ireland</p>
-    </div>
   </div>
 
   <div class="home-panel uk-margin-large-bottom">
     <div class="home-panel-heading">
       <p class="eyebrow">THE 2027 EDITION</p>
       <h2>Schedule</h2>
+    </div>
+    <div class="home-dates" id="dates">
+      <h3>Important dates</h3>
+      {% set dates = get_page(path="dates.md") %}
+      {{ dates.content | safe }}
     </div>
     <div class="home-schedule" id="schedule">
       {% include "schedule.html" %}
