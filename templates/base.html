@@ -32,7 +32,7 @@
     <meta name="robots" content="noindex,nofollow" />
     {% endif %}
 
-    <link href="{{ get_url(path="style.css") }}" rel="stylesheet">
+    <link href="{{ get_url(path="style.css", cachebust=true) }}" rel="stylesheet">
 
     {% if config.extra.plausible and get_env(name="GITHUB_REF", default="") == config.extra.plausible['github_ref'] %}
     <script defer data-domain="{{ config.extra.plausible['domain'] }}" src="{{ config.extra.plausible['src'] | safe }}"></script>

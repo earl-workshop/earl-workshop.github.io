@@ -6,5 +6,5 @@ schedule:
     sessions:
       - starts: "TBA"
         ends: "TBA"
-        kind: "admin"
+        kind: "placeholder"
         title: "Detailed programme coming soon"

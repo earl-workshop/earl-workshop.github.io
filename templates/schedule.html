@@ -7,6 +7,11 @@
   <table class="uk-table uk-table-small schedule-table">
     <tbody>
       {% for session in day.sessions %}
+        {% if session.kind == "placeholder" %}
+        <tr class="schedule-placeholder-row">
+          <td class="schedule-placeholder" colspan="2">{{ session.title }}</td>
+        </tr>
+        {% else %}
         <tr class="schedule-{{ session.kind | default(value="admin") }}{% if session.withdrawn %} schedule-withdrawn{% endif %}">
           <td class="schedule-time">{{ session.starts }}–{{ session.ends }}</td>
           <td class="schedule-item">
@@ -36,6 +41,7 @@
             {% endif %}
           </td>
         </tr>
+        {% endif %}
       {% endfor %}
     </tbody>
   </table>

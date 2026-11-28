@@ -65,7 +65,7 @@ body {
 
 .site-brand img {
     display: block;
-    width: 132px;
+    width: 76px;
     height: auto;
     mix-blend-mode: multiply;
 }
@@ -622,7 +622,7 @@ hr.shamrock-divider {
 .hero-banner-earl,
 .hero-banner-www img {
     display: block;
-    height: clamp(52px, 7vw, 92px);
+    height: clamp(56px, 6vw, 82px);
     width: auto;
 }
 
@@ -632,7 +632,7 @@ hr.shamrock-divider {
 
 .hero-banner-divider {
     width: 1px;
-    height: clamp(40px, 5.5vw, 72px);
+    height: clamp(40px, 4.6vw, 64px);
     background: rgba(14, 122, 76, 0.3);
 }
 
@@ -645,4 +645,39 @@ hr.shamrock-divider {
 
 .home-intro .hero-banner-text h1 {
     max-width: none;
+    font-size: clamp(2rem, 3.6vw, 3.2rem);
+}
+
+.home-panel .schedule-table td.schedule-placeholder {
+    text-align: center;
+    color: #c3dfcf;
+    font-style: italic;
+}
+
+// Centre the homepage panel content
+.home-panel .home-panel-heading {
+    flex-direction: column;
+    align-items: center;
+    gap: 0.35rem;
+    text-align: center;
+}
+
+.home-dates {
+    text-align: center;
+}
+
+.home-dates ul {
+    display: inline-block;
+    margin: 0;
+    text-align: left;
+}
+
+.schedule-day {
+    text-align: center;
+}
+
+.home-panel .schedule-table {
+    max-width: 920px;
+    margin-left: auto;
+    margin-right: auto;
 }
