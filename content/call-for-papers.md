@@ -4,7 +4,7 @@ title = "Call for Papers"
 
 ## Workshop scope
 
-EARL 2026 welcomes research on the evaluation and application of large language models within recommender systems. We particularly encourage work connecting recommendation with core CIKM themes such as information retrieval, knowledge representation, knowledge management, user modeling, personalization, and data-driven intelligent systems.
+EARL 2027 welcomes research on the evaluation and application of large language models within recommender systems. As a workshop of The ACM Web Conference 2027 (WWW 2027), we particularly encourage work connecting recommendation with core WWW 2027 themes, such as web search and information retrieval, web mining and content analysis, user modeling and personalization, social and conversational web platforms, and responsible web-scale AI systems.
 
 We welcome submissions from academia and industry, including exploratory work that raises important questions about the future of LLM-enhanced recommender systems.
 
@@ -21,23 +21,21 @@ Topics include, but are not limited to:
 - Personalization, user modeling, and recommendation across domains.
 - Fairness, safety, privacy, transparency, explainability, and responsible AI.
 
-## Submission formats
-We accept submission formats for both [Full Research Papers](https://cikm2026.diag.uniroma1.it/full-research-papers/) and [Short Research Papers](https://cikm2026.diag.uniroma1.it/short-research-papers/), following the same Call-for-Paper with the CIKM main conference. 
+## Submission
 
-Submissions should use the ACM Proceedings template in double-column format. All accepted papers will be non-archival. We particularly welcome contributions from early-career researchers and students.
+Submissions are handled through [OpenReview](https://openreview.net/group?id=ACM.org/TheWebConf/2027/Workshop/EARL). Detailed submission formats and page limits will be announced soon.
 
 ## Review process
 
-Submissions will undergo double-blind peer review and will be evaluated by at least three reviewers based on academic soundness, relevance to the workshop themes, and interest to the CIKM community.
+Submissions will undergo double-blind peer review and will be evaluated based on academic soundness, relevance to the workshop themes, and interest to the WWW 2027 community.
 
 ## Important dates
 
-Submissions are handled through [OpenReview](https://openreview.net/group?id=ACM.org/CIKM/2026/Workshop/EARL).
-
-- Paper submission deadline: ~~**25 August 2026, 23:59 AoE**~~ **30 August 2026, 23:59 AoE**
-- Author notification: **23 September 2026, 23:59 AoE**
-- Camera-ready version: ~~**30 September 2026, 23:59 AoE**~~ **16 October 2026, 23:59 AoE**
+- Paper submission deadline: **4 January 2027**
+- Author notification: **1 February 2027**
+- Camera-ready version: **16 February 2027**
+- Workshop date: **11 May 2027**
 
 ## Host conference
 
-EARL 2026 will be held at the 35th International ACM Conference on Knowledge and Information Management (CIKM 2026), 8 November 2026, in Rome, Italy. See the [official CIKM 2026 website](https://cikm2026.diag.uniroma1.it/) for conference-wide information.
+EARL 2027 will be held at The ACM Web Conference 2027 (WWW 2027) in Dublin, Ireland. See the [official WWW 2027 website](https://www2027.thewebconf.org/) for conference-wide information.

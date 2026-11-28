@@ -5,8 +5,8 @@
 base_url = "https://earl-workshop.github.io/"
 
 # When adapting the title, do not forget to also adjust base_url above
-title = "EARL Workshop 2026"
-description = "EARL 2026, the 3rd Workshop on Evaluating and Applying Recommender Systems with Large Language Models, co-located with CIKM 2026 in Rome."
+title = "EARL Workshop 2027"
+description = "EARL 2027, the 4th Workshop on Evaluating and Applying Recommender Systems with Large Language Models, co-located with The Web Conference 2027 in Dublin."
 
 # Whether to automatically compile all Sass files in the sass directory
 compile_sass = true
@@ -29,7 +29,6 @@ navigation = [
     { name = "About", target = "" },
     { name = "Workshop Activities", target = "activities/" },
     { name = "Call for Papers", target = "call-for-papers/" },
-    { name = "Accepted Papers", target = "accepted-papers/" },
     { name = "Organizers", target = "organizers/" },
     { name = "PC Members", target = "pc-members/" },
     # { name = "SUPPORTERS", target = "sponsors/" },

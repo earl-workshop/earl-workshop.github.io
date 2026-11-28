@@ -4,21 +4,6 @@ title = "PC Members"
 
 ## Program Committee
 
-We sincerely thank the members of the EARL 2026 Program Committee for their careful and constructive reviews:
+The EARL 2027 Program Committee is being assembled and will be announced soon.
 
-- Arpita Agrawal
-- Humayun Akhtar
-- Ruihai Dong
-- Aakanksha Joshi
-- Irene Li
-- Lei Li
-- Dairui Liu
-- Haotian Liu
-- Jinghui Lu
-- Sixun Ouyang
-- Christos Petridis
-- Guillaume Salha-Galvan
-- Raghav Sharma
-- Sairamvinay Vijayaraghavan
-- Yudi Xiong
-- Haoyu Zhang
+Program Committees of previous editions are listed in the [EARL 2026](https://earl-workshop.github.io/earl2026/), [EARL 2025](https://earl-workshop.github.io/earl2025/), and [EARL 2024](https://earl-workshop.github.io/earl2024/) archives.
