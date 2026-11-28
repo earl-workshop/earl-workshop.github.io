@@ -218,10 +218,25 @@ body {
 }
 
 .event-fact {
+    position: relative;
+    overflow: hidden;
     min-height: 6rem;
     padding: 1rem 1.1rem;
-    border-top: 2px solid $earl-ink;
+    border-top: 2px solid #169B62;
     background: rgba(232, 245, 238, 0.72);
+}
+
+.event-fact::after {
+    content: "";
+    position: absolute;
+    right: 0.7rem;
+    bottom: 0.6rem;
+    width: 34px;
+    height: 34px;
+    background: $shamrock-green center / contain no-repeat;
+    opacity: 0.22;
+    transform: rotate(-12deg);
+    pointer-events: none;
 }
 
 .event-fact-label {
