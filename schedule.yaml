@@ -1,0 +1,10 @@
+---
+# kind: admin | invited | long | short | break
+schedule:
+  - title: "11 May 2027 · Dublin, Ireland"
+    date: "2027-05-11"
+    sessions:
+      - starts: "TBA"
+        ends: "TBA"
+        kind: "placeholder"
+        title: "Detailed programme coming soon"
